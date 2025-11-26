@@ -1,0 +1,5 @@
+[
+  {"name":"OpenAI","url":"https://openai.com","tags":["大模型","API","研究"],"desc":"提供 GPT 系列模型与 API 接入。"},
+  {"name":"Hugging Face","url":"https://huggingface.co","tags":["模型库","开源","社区"],"desc":"模型库、Datasets、Inference API 与社区模型分享。"},
+  {"name":"Midjourney","url":"https://www.midjourney.com","tags":["生成艺术","图像"],"desc":"基于 Discord 的图像生成服务。"}
+]
